@@ -4,7 +4,7 @@
   <metadata>
     <id>triangles</id>
     <version>5.9.17</version>
-    <packageSourceUrl>https://github.com/SamiAhmed7777/choco-packages/tree/master/triangles</packageSourceUrl>
+    <packageSourceUrl>https://github.com/SamiAhmed7777/choco-packages/tree/main/triangles</packageSourceUrl>
     <owners>SamiAhmed7777</owners>
     <title>Cryptographic Triangles</title>
     <authors>Sami Ahmed and the Triangles contributors</authors>
