@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not remove this test for UTF-8: if "Ω" doesn't appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>triangles</id>
+    <version>5.9.17</version>
+    <packageSourceUrl>https://github.com/SamiAhmed7777/choco-packages/tree/master/triangles</packageSourceUrl>
+    <owners>SamiAhmed7777</owners>
+    <title>Cryptographic Triangles</title>
+    <authors>Sami Ahmed and the Triangles contributors</authors>
+    <projectUrl>https://cryptographic-triangles.org/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/SamiAhmed7777/triangles_v5@master/share/pixmaps/nsis-wizard.bmp</iconUrl>
+    <copyright>© 2014-2026 The Cryptographic Triangles developers</copyright>
+    <licenseUrl>https://github.com/SamiAhmed7777/triangles_v5/blob/master/COPYING</licenseUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/SamiAhmed7777/triangles_v5</projectSourceUrl>
+    <bugTrackerUrl>https://github.com/SamiAhmed7777/triangles_v5/issues</bugTrackerUrl>
+    <docsUrl>https://github.com/SamiAhmed7777/triangles_v5/blob/master/README.md</docsUrl>
+    <tags>triangles crypto cryptocurrency wallet blockchain staking pos privacy tor admin</tags>
+    <summary>Cryptographic Triangles: privacy-focused Proof-of-Stake cryptocurrency with Tor v3.</summary>
+    <description>Cryptographic Triangles (TRI) is a Bitcoin-derived cryptocurrency featuring Proof-of-Stake consensus, Tor v3 onion routing, and encrypted peer-to-peer messaging.
+
+The Windows installer ships the following binaries:
+- trianglesd.exe — headless daemon (RPC + P2P)
+- triangles-cli.exe — JSON-RPC client
+- triangles-qt.exe — Qt5 GUI wallet
+
+This package installs to `$env:ProgramFiles\Cryptographic Triangles\` and adds the install directory to the system PATH for command-line use of trianglesd and triangles-cli.
+
+After install:
+- Start the daemon:        trianglesd (in any shell)
+- Get wallet info:         triangles-cli getinfo
+- Launch the GUI wallet:   "Cryptographic Triangles" desktop shortcut, or `triangles-qt`
+
+For setup, configuration, and the full RPC command list, see:
+https://github.com/SamiAhmed7777/triangles_v5
+
+Source code: https://github.com/SamiAhmed7777/triangles_v5
+License: MIT (see COPYING)</description>
+    <releaseNotes>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.17</releaseNotes>
+    <dependencies>
+      <dependency id="chocolatey-core.extension" version="1.3.3" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
