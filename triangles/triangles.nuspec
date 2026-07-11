@@ -3,7 +3,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>triangles</id>
-    <version>5.9.17</version>
+    <version>6.1.7</version>
     <packageSourceUrl>https://github.com/SamiAhmed7777/choco-packages/tree/main/triangles</packageSourceUrl>
     <owners>SamiAhmed7777</owners>
     <title>Cryptographic Triangles</title>
@@ -37,7 +37,7 @@ https://github.com/SamiAhmed7777/triangles_v5
 
 Source code: https://github.com/SamiAhmed7777/triangles_v5
 License: MIT (see COPYING)</description>
-    <releaseNotes>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.17</releaseNotes>
+    <releaseNotes>https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.1.7</releaseNotes>
     <dependencies>
       <dependency id="chocolatey-core.extension" version="1.3.3" />
     </dependencies>
