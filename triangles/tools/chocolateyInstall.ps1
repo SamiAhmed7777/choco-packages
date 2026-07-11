@@ -1,8 +1,8 @@
 $ErrorActionPreference = 'Stop'
 
 $toolsDir = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
-$url64    = 'https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.17/Cryptographic-Triangles-5.9.17-win-x64-setup.exe'
-$checksum64     = 'd6c7118b602344da8a40e4304f69e1b2f90fbf9c2579128429993ae5c1b7a0b1'
+$url64    = 'https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.1.7/Cryptographic-Triangles-6.1.7-win-x64-setup.exe'
+$checksum64     = '23e97cf4d1f688cfa23de67285d9a8c185582d5f17b6a7eb00cabcac145e5ab3'
 $checksumType64 = 'sha256'
 
 $packageArgs = @{
