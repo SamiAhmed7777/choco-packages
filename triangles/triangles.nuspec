@@ -9,7 +9,7 @@
     <title>Cryptographic Triangles</title>
     <authors>Sami Ahmed and the Triangles contributors</authors>
     <projectUrl>https://cryptographic-triangles.org/</projectUrl>
-    <iconUrl>https://cdn.jsdelivr.net/gh/SamiAhmed7777/triangles_v5@master/share/pixmaps/nsis-wizard.bmp</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/SamiAhmed7777/choco-packages@main/triangles/tools/nsis-wizard.png</iconUrl>
     <copyright>© 2014-2026 The Cryptographic Triangles developers</copyright>
     <licenseUrl>https://github.com/SamiAhmed7777/triangles_v5/blob/master/COPYING</licenseUrl>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
