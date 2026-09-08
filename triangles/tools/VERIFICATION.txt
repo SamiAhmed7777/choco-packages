@@ -7,16 +7,23 @@ GitHub release for v6.2.6.7:
     https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.7/Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe
 
 The download URL and SHA256 checksum are recorded in this package's
-chocolateyInstall.ps1 script. After install, you can verify the integrity of
-the downloaded installer by re-computing its SHA256 and comparing it to the
-expected value:
+chocolateyInstall.ps1 script, and Chocolatey verifies the download against
+that checksum automatically before running the installer.
+
+To verify independently, download the installer from the release URL above
+and compare its SHA256 to the expected value:
 
     Expected SHA256: e4d5325a99283ec7f963c314884d850ab1ffc8a0d9eaa5aea01bf30e7289ef62
     Source:         https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.7
 
-You can verify the checksum yourself with PowerShell:
+    PS> Get-FileHash .\Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe -Algorithm SHA256
 
-    PS> Get-FileHash 'C:\ProgramData\chocolatey\lib\triangles\tools\Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe' -Algorithm SHA256
+IMPORTANT: If the checksum of your downloaded installer does NOT match the
+expected value, DO NOT run the installer. Please report the mismatch at
+https://github.com/SamiAhmed7777/triangles_v5/issues
+
+Note: the installer is downloaded by Chocolatey into a temporary/cache
+location at install time and is not kept in this package's tools directory.
 
 The installed binaries (trianglesd.exe, triangles-cli.exe, triangles-qt.exe)
 are located in:
