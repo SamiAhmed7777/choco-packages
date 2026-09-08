@@ -12,7 +12,7 @@ a privacy-focused Proof-of-Stake cryptocurrency derived from Bitcoin Core.
 | Field | Value |
 |---|---|
 | Package ID | `triangles` |
-| Current version | 5.9.17 |
+| Current version | 6.2.6.7 |
 | License | MIT |
 | Maintainer | [SamiAhmed7777](https://github.com/SamiAhmed7777) |
 | Source repo | [SamiAhmed7777/triangles_v5](https://github.com/SamiAhmed7777/triangles_v5) |

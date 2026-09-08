@@ -2,21 +2,21 @@ VERIFICATION
 ===========
 
 This package downloads the Triangles Windows installer from the official
-GitHub release for v5.9.17:
+GitHub release for v6.2.6.7:
 
-    https://github.com/SamiAhmed7777/triangles_v5/releases/download/v5.9.17/Cryptographic-Triangles-5.9.17-win-x64-setup.exe
+    https://github.com/SamiAhmed7777/triangles_v5/releases/download/v6.2.6.7/Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe
 
 The download URL and SHA256 checksum are recorded in this package's
 chocolateyInstall.ps1 script. After install, you can verify the integrity of
 the downloaded installer by re-computing its SHA256 and comparing it to the
 expected value:
 
-    Expected SHA256: d6c7118b602344da8a40e4304f69e1b2f90fbf9c2579128429993ae5c1b7a0b1
-    Source:         https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v5.9.17
+    Expected SHA256: e4d5325a99283ec7f963c314884d850ab1ffc8a0d9eaa5aea01bf30e7289ef62
+    Source:         https://github.com/SamiAhmed7777/triangles_v5/releases/tag/v6.2.6.7
 
 You can verify the checksum yourself with PowerShell:
 
-    PS> Get-FileHash 'C:\ProgramData\chocolatey\lib\triangles\tools\Cryptographic-Triangles-5.9.17-win-x64-setup.exe' -Algorithm SHA256
+    PS> Get-FileHash 'C:\ProgramData\chocolatey\lib\triangles\tools\Cryptographic-Triangles-6.2.6.7-win-x64-setup.exe' -Algorithm SHA256
 
 The installed binaries (trianglesd.exe, triangles-cli.exe, triangles-qt.exe)
 are located in:
@@ -28,6 +28,3 @@ Source code:
 
 Build instructions (Windows):
     https://github.com/SamiAhmed7777/triangles_v5/blob/master/doc/build-msw.txt
-
-If the checksum does not match, do NOT run the installer. Please open an issue
-at https://github.com/SamiAhmed7777/choco-packages/issues
